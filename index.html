@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Fire Detection Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>🧯 IoT Fire Detection &amp; Extinguishing Dashboard</h1>
+        
+        <div class="alert-message" id="alertMessage">
+            Area Safe
+        </div>
+        
+        <div class="dashboard-grid">
+            <div class="card">
+                <h3>Fire Status</h3>
+                <div class="status-indicator" id="fireStatus">
+                    <span class="status safe">NO</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>PUMP Status</h3>
+                <div class="status-indicator" id="pumpStatus">
+                    <span class="status off">OFF</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>Buzzer Status</h3>
+                <div class="status-indicator" id="buzzerStatus">
+                    <span class="status inactive">INACTIVE</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>Flame Sensor Value</h3>
+                <div class="value" id="flameValue">0</div>
+            </div>
+            
+            <div class="card full-width">
+                <h3>Last Detected Timestamp</h3>
+                <div class="timestamp" id="lastDetected">Never</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
